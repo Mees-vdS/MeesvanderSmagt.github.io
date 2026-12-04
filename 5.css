@@ -1,0 +1,232 @@
+
+#wb_header { height: 0px; }
+#wb_header > .wb_cont_bg { background-color: transparent; }
+#wb_header > .wb_cont_bg:before { background: transparent none repeat left top; background-size: auto auto; opacity: 1; }
+#wb_main { height: 805px; padding-bottom: 10px; background-color: transparent; }
+#wb_main:before { background: transparent url("../gallery_gen/4c297d2f800c2af8be95eeb5dc8ec103.png") no-repeat center center; background-size: cover; opacity: 1; }
+#wb_footer { height: 0px; }
+#wb_footer > .wb_cont_bg { background-color: transparent; }
+#wb_footer > .wb_cont_bg:before { background: transparent none repeat left top; background-size: auto auto; opacity: 1; }
+html { scroll-behavior: smooth; }
+body { background-color: transparent; }
+body.site:before { background: transparent none repeat-x scroll left top; background-size: auto auto; opacity: 1; }
+.wb_sbg { background: transparent none repeat-x left top; }
+body, .wb_sbg { min-width: 320px; min-height: 1005px; }
+.wb_cont_inner { width: 320px; height: 100%; }
+.wb_cont_bg { width: 320px; margin-left: -160px; }
+.root { height: 805px; min-height: 1005px; }
+#wb_element_instance56 { opacity: 1; border-radius: 0; -webkit-border-radius: 0; -moz-border-radius: 0; border: 1px none #000000; box-sizing: border-box; overflow: hidden; top: 169px; left: 136px; min-width: 1px; width: 1px; min-height: 1px; height: 1px; display: block; z-index: 410; }
+#wb_element_instance56 img { width: 1px; height: 1px; display: block; position: static; left: 0px; top: 0px; }
+#wb_element_instance57 .btn-collapser { display: inline-block; margin-top: -2.5px; background-color: #0083db; border-color: #000000; }
+#wb_element_instance57 .btn-collapser > .icon-bar { background-color: #000000; }
+#wb_element_instance57 .btn-collapser:hover { background-color: #000000; border-color: #ffffff; }
+#wb_element_instance57 .btn-collapser:hover > .icon-bar { background-color: #ffffff; }
+#wb_element_instance57 { top: 60px; left: 0px; min-width: 320px; width: 320px; min-height: 24px; height: 24px; display: none; z-index: 621; }
+#wb_element_instance57 ul { background: #0083db none repeat left top; border: 1px none #000000; }
+#wb_element_instance57 > ul { display: none; }
+#wb_element_instance57.collapse-expanded > ul { display: block; float: none; height: auto; overflow: hidden; overflow-y: auto; }
+#wb_element_instance57.collapse-expanded > ul > li { display: block; }
+#wb_element_instance57.collapse-expanded li > ul { position: static; }
+#wb_element_instance57.collapse-expanded li.active > ul { display: block!important; }
+#wb_element_instance57.collapse-expanded li.over > ul { display: block!important; }
+#wb_element_instance57, #wb_element_instance57 ul { text-align: center; }
+#wb_element_instance57 ul ul { background: #ffffff none repeat right top; }
+#wb_element_instance57 li { margin: 0px 20px 0px 20px; }
+#wb_element_instance57 li a { text-transform: none; border-top: 2px solid #000000; border-right: 0px none #000000; border-bottom: 2px solid #000000; border-left: 0px none #000000; padding: 15px 15px 15px 15px; font: normal normal 16px 'Comfortaa',Arial,display; text-decoration: none; color: #000000; line-height: 18px; background: transparent none no-repeat center top; }
+#wb_element_instance57 li.over > a, #wb_element_instance57 li:focus > a { border-top: 2px none #ffffff; border-right: 0px none #000000; border-bottom: 2px none #ffffff; border-left: 0px none #000000; font: normal normal 16px 'Comfortaa',Arial,display; text-decoration: none; color: #ffffff; line-height: 18px; background: #000000 none no-repeat center top; }
+#wb_element_instance57 li.active > a { border-top: 2px none #ffffff; border-right: 0px none #000000; border-bottom: 2px none #ffffff; border-left: 0px none #000000; font: normal normal 16px 'Comfortaa',Arial,display; text-decoration: none; color: #ffffff; line-height: 18px; background: #000000 none no-repeat center center; }
+#wb_element_instance57:not(.collapse-expanded) .vmenu ul.open-left,#wb_element_instance57:not(.collapse-expanded) .hmenu ul.open-left { left: auto; right: 100%; }
+#wb_element_instance57:not(.collapse-expanded) .hmenu > li > ul.open-left { left: auto; right: 0; }
+#wb_element_instance58 form tr.area-row > th { height: 1%; }
+#wb_element_instance58 form tr.area-row > td { height: 1%; }
+#wb_element_instance58 form tr.form-footer > td { height: 20px; }
+#wb_element_instance58 form .form-area-field { height: 100px; }
+#wb_element_instance58 { top: 465px; left: 32px; min-width: 256px; width: 256px; min-height: 110px; height: 110px; display: block; z-index: 332; }
+#wb_element_instance59 { top: 350px; left: -20px; min-width: 1920px; width: 1920px; min-height: 310px; height: 310px; display: block; z-index: 334; }
+#wb_element_instance59 > .wb_shp:before { background: transparent none repeat scroll center center; background-size: auto auto; opacity: 1; }
+#wb_element_instance59 > .wb_shp { background-color: transparent; border: 1px none #000000; border-radius: 0px 0px 0px 0px; -moz-border-radius: 0px 0px 0px 0px; -webkit-border-radius: 0px 0px 0px 0px; width: 1920px; height: 310px; }
+#wb_element_instance60 p:last-child { margin-bottom: 0; }
+#wb_element_instance60 { opacity: 1; top: 460px; left: 0px; min-width: 320px; width: 320px; min-height: 24px; height: 24px; display: block; z-index: 336; }
+#wb_element_instance61 { top: 640px; left: 140px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; z-index: 340; }
+#wb_element_instance61 .wb_button { width: 40px; height: 40px; font-family: Georgia,serif; font-size: 10px; text-align: center; border: 1px none #000000; border-radius: 0px 0px 0px 0px; -moz-border-radius: 0px 0px 0px 0px; -webkit-border-radius: 0px 0px 0px 0px; background-color: transparent; }
+#wb_element_instance61 .wb_button > span { color: #000000; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance61 .wb_button:before { background: transparent url("../gallery_gen/8ceaa02ac47bf6e23756be7ded0624b4.png") no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance61 .wb_button:hover > span { color: #ffffff; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance61 .wb_button:hover { background-color: transparent; }
+#wb_element_instance61 .wb_button:hover:before { background: transparent url("../gallery_gen/a27d35e9db6604c03f9ea141f13d7e8e.png") no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance61 .wb_button:active > span { color: #000000; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance61 .wb_button:active { background-color: transparent; }
+#wb_element_instance61 .wb_button:active:before { background: transparent url("../gallery_gen/8ceaa02ac47bf6e23756be7ded0624b4.png") no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance62 { top: 640px; left: 210px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; z-index: 342; }
+#wb_element_instance62 .wb_button { width: 40px; height: 40px; font-family: Georgia,serif; font-size: 10px; text-align: center; border: 1px none #000000; border-radius: 0px 0px 0px 0px; -moz-border-radius: 0px 0px 0px 0px; -webkit-border-radius: 0px 0px 0px 0px; background-color: transparent; }
+#wb_element_instance62 .wb_button > span { color: #000000; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance62 .wb_button:before { background: transparent url("../gallery_gen/bcc95ea79410a312148a54d07c8d3cc2.png") no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance62 .wb_button:hover > span { color: #ffffff; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance62 .wb_button:hover { background-color: transparent; }
+#wb_element_instance62 .wb_button:hover:before { background: transparent url("../gallery_gen/ee9ca012c0a3be5b584d62486e56a8f3.png") no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance62 .wb_button:active > span { color: #000000; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance62 .wb_button:active { background-color: transparent; }
+#wb_element_instance62 .wb_button:active:before { background: transparent url("../gallery_gen/bcc95ea79410a312148a54d07c8d3cc2.png") no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance63 { top: 220px; left: 13px; min-width: 294px; width: 294px; min-height: 80px; height: 80px; display: block; z-index: 343; }
+#wb_element_instance63 .wb_button { width: 294px; height: 80px; font-family: 'Capture it'; font-size: 20px; text-align: center; border: 3px double #ffffff; border-radius: 7px 7px 7px 7px; -moz-border-radius: 7px 7px 7px 7px; -webkit-border-radius: 7px 7px 7px 7px; background-color: transparent; }
+#wb_element_instance63 .wb_button > span { color: #ffffff; font-style: normal; font-weight: normal; text-decoration: none; }
+#wb_element_instance63 .wb_button:before { background: transparent url("../gallery_gen/703f5d8c0495a8f7ca7701bec02cb1ba.jpg") no-repeat scroll center center; background-size: cover; opacity: 1; }
+#wb_element_instance63 .wb_button:hover > span { color: #ffffff; font-style: normal; font-weight: normal; text-decoration: none; }
+#wb_element_instance63 .wb_button:hover { background-color: transparent; }
+#wb_element_instance63 .wb_button:hover:before { background: transparent url("../gallery_gen/703f5d8c0495a8f7ca7701bec02cb1ba.jpg") repeat scroll center center; background-size: auto auto; opacity: 1; }
+#wb_element_instance63 .wb_button:active > span { color: #ffffff; font-style: normal; font-weight: normal; text-decoration: none; }
+#wb_element_instance63 .wb_button:active { background-color: transparent; }
+#wb_element_instance63 .wb_button:active:before { background: transparent url("../gallery_gen/703f5d8c0495a8f7ca7701bec02cb1ba.jpg") repeat scroll center center; background-size: cover; opacity: 1; }
+#wb_element_instance64 { top: 660px; left: 200px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; z-index: 344; }
+#wb_element_instance64 .wb_button { width: 40px; height: 40px; font-family: Georgia,serif; font-size: 10px; text-align: center; border: 1px none #000000; border-radius: 0px 0px 0px 0px; -moz-border-radius: 0px 0px 0px 0px; -webkit-border-radius: 0px 0px 0px 0px; background-color: transparent; }
+#wb_element_instance64 .wb_button > span { color: #000000; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance64 .wb_button:before { background: transparent none no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance64 .wb_button:hover > span { color: #ffffff; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance64 .wb_button:hover { background-color: transparent; }
+#wb_element_instance64 .wb_button:hover:before { background: transparent none no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance64 .wb_button:active > span { color: #000000; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance64 .wb_button:active { background-color: transparent; }
+#wb_element_instance64 .wb_button:active:before { background: transparent none no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance65 { top: 340px; left: 13px; min-width: 294px; width: 294px; min-height: 80px; height: 80px; display: block; z-index: 345; }
+#wb_element_instance65 .wb_button { width: 294px; height: 80px; font-family: 'Capture it'; font-size: 20px; text-align: center; border: 3px double #ffffff; border-radius: 7px 7px 7px 7px; -moz-border-radius: 7px 7px 7px 7px; -webkit-border-radius: 7px 7px 7px 7px; background-color: transparent; }
+#wb_element_instance65 .wb_button > span { color: #ffffff; font-style: normal; font-weight: normal; text-decoration: none; }
+#wb_element_instance65 .wb_button:before { background: transparent url("../gallery_gen/c98e74f5e04302757c6656b421889eb1.png") no-repeat scroll center center; background-size: cover; opacity: 1; }
+#wb_element_instance65 .wb_button:hover > span { color: #ffffff; font-style: normal; font-weight: normal; text-decoration: none; }
+#wb_element_instance65 .wb_button:hover { background-color: transparent; }
+#wb_element_instance65 .wb_button:hover:before { background: transparent url("../gallery_gen/50b20815604429d189b5991cb8a8dcc3.png") repeat scroll center bottom; background-size: cover; opacity: 1; }
+#wb_element_instance65 .wb_button:active > span { color: #ffffff; font-style: normal; font-weight: normal; text-decoration: none; }
+#wb_element_instance65 .wb_button:active { background-color: transparent; }
+#wb_element_instance65 .wb_button:active:before { background: transparent url("../gallery_gen/c98e74f5e04302757c6656b421889eb1.png") repeat scroll center center; background-size: cover; opacity: 1; }
+#wb_element_instance66 { top: 100px; left: 10px; min-width: 294px; width: 294px; min-height: 80px; height: 80px; display: block; z-index: 346; }
+#wb_element_instance66 .wb_button { width: 294px; height: 80px; font-family: 'Capture it'; font-size: 20px; text-align: center; border: 3px double #ffffff; border-radius: 7px 7px 7px 7px; -moz-border-radius: 7px 7px 7px 7px; -webkit-border-radius: 7px 7px 7px 7px; background-color: transparent; }
+#wb_element_instance66 .wb_button > span { color: #ffffff; font-style: normal; font-weight: normal; text-decoration: none; }
+#wb_element_instance66 .wb_button:before { background: transparent url("../gallery_gen/abcf8d8c1cf28b88bd119e5c24bdfb8b.png") no-repeat scroll left center; background-size: cover; opacity: 1; }
+#wb_element_instance66 .wb_button:hover > span { color: #bfc3de; font-style: normal; font-weight: normal; text-decoration: none; }
+#wb_element_instance66 .wb_button:hover { background-color: transparent; }
+#wb_element_instance66 .wb_button:hover:before { background: transparent url("../gallery_gen/abcf8d8c1cf28b88bd119e5c24bdfb8b.png") no-repeat scroll center center; background-size: cover; opacity: 1; }
+#wb_element_instance66 .wb_button:active > span { color: #ffffff; font-style: normal; font-weight: normal; text-decoration: none; }
+#wb_element_instance66 .wb_button:active { background-color: transparent; }
+#wb_element_instance66 .wb_button:active:before { background: transparent url("../gallery_gen/abcf8d8c1cf28b88bd119e5c24bdfb8b.png") no-repeat scroll center center; background-size: cover; opacity: 1; }
+#wb_element_instance67 { top: 640px; left: 70px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; z-index: 347; }
+#wb_element_instance67 .wb_button { width: 40px; height: 40px; font-family: Georgia,serif; font-size: 10px; text-align: center; border: 1px none #000000; border-radius: 0px 0px 0px 0px; -moz-border-radius: 0px 0px 0px 0px; -webkit-border-radius: 0px 0px 0px 0px; background-color: transparent; }
+#wb_element_instance67 .wb_button > span { color: #000000; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance67 .wb_button:before { background: transparent url("../gallery_gen/ccbe04a2b0c534b38e60355a653eff0a.png") no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance67 .wb_button:hover > span { color: #ffffff; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance67 .wb_button:hover { background-color: transparent; }
+#wb_element_instance67 .wb_button:hover:before { background: transparent url("../gallery_gen/7c47ffaafa21d2279fa2f1e5d765358c.png") no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance67 .wb_button:active > span { color: #000000; font-style: normal; font-weight: bold; text-decoration: none; }
+#wb_element_instance67 .wb_button:active { background-color: transparent; }
+#wb_element_instance67 .wb_button:active:before { background: transparent url("../gallery_gen/ccbe04a2b0c534b38e60355a653eff0a.png") no-repeat scroll center center; background-size: contain; opacity: 1; }
+#wb_element_instance68 { top: 20px; left: 0px; display: block; z-index: 9999; }
+
+
+@media (min-width: 768px) {
+	#wb_header { height: 0px; }
+	#wb_main { height: 870px; }
+	#wb_footer { height: 0px; }
+	body, .wb_sbg { min-width: 768px; min-height: 1070px; }
+	.wb_cont_inner { width: 768px; }
+	.wb_cont_bg { width: 768px; margin-left: -384px; }
+	.root { height: 870px; min-height: 1070px; }
+	#wb_element_instance56 { top: 180px; left: 360px; min-width: 1px; width: 1px; min-height: 1px; height: 1px; display: block; }
+	#wb_element_instance56 img { width: 1px; height: 1px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance57 { top: 60px; left: 0px; min-width: 768px; width: 768px; min-height: 24px; height: 24px; display: none; }
+	#wb_element_instance57 ul { background: transparent none repeat right top; }
+	#wb_element_instance57 .btn-collapser { display: none; }
+	#wb_element_instance57 > ul { display: block; }
+	#wb_element_instance58 form .form-area-field { height: 100px; }
+	#wb_element_instance58 { top: 532px; left: 157px; min-width: 460px; width: 460px; min-height: 110px; height: 110px; display: block; }
+	#wb_element_instance59 { top: 440px; left: 0px; min-width: 1920px; width: 1920px; min-height: 310px; height: 310px; display: block; }
+	#wb_element_instance59 > .wb_shp { width: 1920px; height: 310px; }
+	#wb_element_instance60 { top: 518px; left: 164px; min-width: 440px; width: 440px; min-height: 24px; height: 24px; display: block; }
+	#wb_element_instance61 { top: 700px; left: 364px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance61 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance62 { top: 700px; left: 440px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance62 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance63 { top: 270px; left: 237px; min-width: 294px; width: 294px; min-height: 80px; height: 80px; display: block; }
+	#wb_element_instance63 .wb_button { width: 294px; height: 80px; }
+	#wb_element_instance64 { top: 720px; left: 380px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance64 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance65 { top: 390px; left: 267px; min-width: 233px; width: 233px; min-height: 60px; height: 60px; display: block; }
+	#wb_element_instance65 .wb_button { width: 233px; height: 60px; }
+	#wb_element_instance66 { top: 131px; left: 187px; min-width: 394px; width: 394px; min-height: 100px; height: 100px; display: block; }
+	#wb_element_instance66 .wb_button { width: 394px; height: 100px; }
+	#wb_element_instance67 { top: 700px; left: 290px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance67 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance68 { top: 20px; left: 0px; display: block; }
+}
+
+@media (min-width: 992px) {
+	#wb_header { height: 0px; }
+	#wb_main { height: 805px; }
+	#wb_footer { height: 0px; }
+	body, .wb_sbg { min-width: 992px; min-height: 1005px; }
+	.wb_cont_inner { width: 992px; }
+	.wb_cont_bg { width: 992px; margin-left: -496px; }
+	.root { height: 805px; min-height: 1005px; }
+	#wb_element_instance56 { top: 220px; left: 400px; min-width: 1px; width: 1px; min-height: 1px; height: 1px; display: block; }
+	#wb_element_instance56 img { width: 1px; height: 1px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance57 { top: 60px; left: 0px; min-width: 992px; width: 992px; min-height: 24px; height: 24px; display: none; }
+	#wb_element_instance57 ul { background: transparent none repeat right top; }
+	#wb_element_instance57 .btn-collapser { display: none; }
+	#wb_element_instance57 > ul { display: block; }
+	#wb_element_instance58 form .form-area-field { height: 100px; }
+	#wb_element_instance58 { top: 520px; left: 250px; min-width: 539px; width: 539px; min-height: 110px; height: 110px; display: block; }
+	#wb_element_instance59 { top: 430px; left: 10px; min-width: 1920px; width: 1920px; min-height: 310px; height: 310px; display: block; }
+	#wb_element_instance59 > .wb_shp { width: 1920px; height: 310px; }
+	#wb_element_instance60 { top: 500px; left: 282px; min-width: 440px; width: 440px; min-height: 24px; height: 24px; display: block; }
+	#wb_element_instance61 { top: 700px; left: 476px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance61 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance62 { top: 700px; left: 550px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance62 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance63 { top: 290px; left: 349px; min-width: 294px; width: 294px; min-height: 80px; height: 80px; display: block; }
+	#wb_element_instance63 .wb_button { width: 294px; height: 80px; }
+	#wb_element_instance64 { top: 720px; left: 492px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance64 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance65 { top: 400px; left: 386px; min-width: 219px; width: 219px; min-height: 70px; height: 70px; display: block; }
+	#wb_element_instance65 .wb_button { width: 219px; height: 70px; }
+	#wb_element_instance66 { top: 140px; left: 292px; min-width: 400px; width: 400px; min-height: 120px; height: 120px; display: block; }
+	#wb_element_instance66 .wb_button { width: 400px; height: 120px; }
+	#wb_element_instance67 { top: 700px; left: 401px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance67 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance68 { top: 20px; left: 0px; display: block; }
+}
+
+@media (min-width: 1200px) {
+	#wb_header { height: 0px; }
+	#wb_main { height: 1062px; }
+	#wb_footer { height: 0px; }
+	body, .wb_sbg { min-width: 1200px; min-height: 1065px; }
+	.wb_cont_inner { width: 1200px; }
+	.wb_cont_bg { width: 1200px; margin-left: -600px; }
+	.root { height: 1062px; min-height: 1065px; }
+	#wb_element_instance56 { top: 1051px; left: 506px; min-width: 1px; width: 1px; min-height: 1px; height: 1px; display: block; }
+	#wb_element_instance56 img { width: 1px; height: 1px; display: block; position: static; left: 0px; top: 0px; }
+	#wb_element_instance57 { top: 60px; left: 0px; min-width: 1196px; width: 1196px; min-height: 24px; height: 24px; display: none; }
+	#wb_element_instance57 ul { background: transparent none repeat right top; }
+	#wb_element_instance57 .btn-collapser { display: none; }
+	#wb_element_instance57 > ul { display: block; }
+	#wb_element_instance58 form .form-area-field { height: 100px; }
+	#wb_element_instance58 { top: 660px; left: 340px; min-width: 520px; width: 520px; min-height: 72px; height: 72px; display: block; }
+	#wb_element_instance59 { top: 116px; left: 0px; min-width: 1200px; width: 1200px; min-height: 196px; height: 196px; display: none; }
+	#wb_element_instance59 > .wb_shp { width: 1200px; height: 196px; }
+	#wb_element_instance60 { top: 620px; left: 380px; min-width: 440px; width: 440px; min-height: 26px; height: 26px; display: block; }
+	#wb_element_instance61 { top: 790px; left: 581px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance61 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance62 { top: 790px; left: 654px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance62 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance63 { top: 380px; left: 453px; min-width: 294px; width: 294px; min-height: 80px; height: 80px; display: block; }
+	#wb_element_instance63 .wb_button { width: 294px; height: 80px; }
+	#wb_element_instance64 { top: 800px; left: 621px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance64 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance65 { top: 520px; left: 482px; min-width: 236px; width: 236px; min-height: 60px; height: 60px; display: block; }
+	#wb_element_instance65 .wb_button { width: 236px; height: 60px; }
+	#wb_element_instance66 { top: 190px; left: 375px; min-width: 450px; width: 450px; min-height: 130px; height: 130px; display: block; }
+	#wb_element_instance66 .wb_button { width: 450px; height: 130px; }
+	#wb_element_instance67 { top: 790px; left: 505px; min-width: 40px; width: 40px; min-height: 40px; height: 40px; display: block; }
+	#wb_element_instance67 .wb_button { width: 40px; height: 40px; }
+	#wb_element_instance68 { top: 20px; left: 0px; display: block; }
+}
+
+@media (max-width: 767px) {
+}
